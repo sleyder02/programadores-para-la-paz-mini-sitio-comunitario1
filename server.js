@@ -85,7 +85,7 @@ app.post("/api/login", (req, res) => {
     })
   }
 
-  if (usuario === "docente" && clave === "demo") {
+  if (usuario === "docente" && clave === "1234") {
     return res.json({
       mensaje: "Login pedagógico correcto. Ya puedes probar la ruta protegida.",
       usuario: "docente",

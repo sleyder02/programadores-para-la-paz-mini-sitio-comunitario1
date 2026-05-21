@@ -1,8 +1,8 @@
 Procedimiento de ejecución del proyecto – Clase 24
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:leider david ramos caro
+Fecha:20/5/2026
+Nombre de la rama:leider_ramos
 
 Escribe el procedimiento para que otra persona pueda ejecutar el proyecto.
 
@@ -11,66 +11,70 @@ Escribe el procedimiento para que otra persona pueda ejecutar el proyecto.
 ¿Qué debe tener instalado la persona?
 Ejemplos: Git, Node.js, navegador, editor de código.
 
-Respuesta:
+Respuesta: git, git hub cuenta, entorno puede ser cursor o VSC, depende con que fremeword se piense trabajar,
+node.js,react, entreotros.
 
 2. Clonar repositorio
 
 Comando:
 
-Respuesta:
+Respuesta:git clone nombre repositorio
 
 3. Entrar a la carpeta del proyecto
 
 Comando:
 
-Respuesta:
+Respuesta:cd
 
 4. Crear o cambiar a rama personal
 
 Comando:
 
-Respuesta:
+Respuesta:git checkout -b leider_ramos
 
 5. Instalar dependencias
 
 Comando:
 
-Respuesta:
+Respuesta:npm install
 
 6. Ejecutar el proyecto
 
 Comando:
 
-Respuesta:
+Respuesta:npm run sitio
 
 7. Abrir en navegador
 
-Dirección:
+Dirección:http://localhost:3000
 
-Respuesta:
+Respuesta:nos carga el mini sitio
 
 8. Probar rutas de la API
 
 Escribe las rutas que se deben probar:
 
-Respuesta:
+Respuesta:GET /api/mensajes
+GET /api/calendario
+GET /api/resumen
+POST /api/login
 
 9. Probar login pedagógico
 
-Usuario de demostración:
+Usuario de demostración:docente
 
-Clave de demostración:
+Clave de demostración:demo
 
-Resultado esperado:
+Resultado esperado:mensaje de vienvenida
 
 10. Verificación final
 
 ¿Cómo sabe la persona que el proyecto está funcionando?
 
-Respuesta:
+Respuesta:cunado nos carga todas las rutas y funcionan los botones, tambien cuando se puede levantar el servidor.
 
 11. Nota de seguridad
 
 ¿Qué información NO debe publicarse?
 
-Respuesta:
+Respuesta:contraseñas nuemro de telèfonos

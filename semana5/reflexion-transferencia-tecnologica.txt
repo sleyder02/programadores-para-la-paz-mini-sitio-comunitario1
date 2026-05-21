@@ -25,3 +25,10 @@ En tu respuesta menciona al menos cinco de estas ideas:
 - cultura de paz
 
 Respuesta:
+Al integrar la documentación como transparencia, se rinden cuentas claras a la comunidad sobre el uso 
+de recursos y decisiones, lo que blinda el proceso contra la desconfianza. En el plano técnico, la transferencia
+tecnológica asegura que los conocimientos no se pierdan cuando los líderes rotan, permitiendo 
+que nuevos miembros retomen el trabajo sin fricciones gracias a la claridad operativa de los manuales. 
+En proyectos de software o datos, un README bien estructurado se convierte en la puerta de entrada para
+que cualquiera entienda el propósito y colabore abiertamente. Además, registrar cómo se automatizan   los procesos o se toman decisiones algorítmicas promueve un uso responsable de IA, garantizando que
+la tecnología sirva al bien común con ética, trazabilidad y control humano.

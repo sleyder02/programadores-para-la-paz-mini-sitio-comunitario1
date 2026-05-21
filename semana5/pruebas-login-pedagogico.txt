@@ -15,7 +15,7 @@ http://localhost:3000
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si
 
 Prueba 2: Login con credenciales de demostración
 
@@ -31,7 +31,7 @@ El servidor responde con mensaje de login pedagógico correcto.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: ya podemos ver la demas informacion.
 
 Prueba 3: Login con clave incorrecta
 
@@ -47,13 +47,13 @@ El servidor responde que usuario o clave son incorrectos.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta:no se puede acceder a la informacion.
 
 Prueba 4: Revisar almacenamiento del token de demostración
 
 ¿Qué token de demostración devuelve el servidor?
 
-Respuesta:
+Respuesta:Usuario o clave de demostración incorrectos.
 
 5. ¿Por qué este token no debe confundirse con seguridad real?
 
@@ -61,4 +61,4 @@ Respuesta:
 
 6. ¿Para qué se usará este login en la Clase 25?
 
-Respuesta:
+Respuesta:para que un usuario puede publicar diferentes noticias.

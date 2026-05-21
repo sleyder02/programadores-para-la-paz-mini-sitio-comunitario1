@@ -1,8 +1,8 @@
 Registro de uso verificable de IA – Clase 24
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: leider david ramos caro
+Fecha:20/2026
+Nombre de la rama:leider_ramos
 
 Importante:
 La IA puede ayudar a mejorar claridad, ordenar pasos y revisar redacción, pero toda sugerencia debe verificarse en el proyecto real.
@@ -18,15 +18,15 @@ No debes compartir con IA:
 1. ¿Para qué usaste IA en esta clase?
 Ejemplos: mejorar README, organizar pasos de ejecución, aclarar error, revisar redacción.
 
-Respuesta:
+Respuesta: la utilice para acalarar codigo que no entendia muy bien
 
 2. Escribe la pregunta que hiciste a la IA:
 
-Respuesta:
+Respuesta:que significa el codogo de loguin, y me explico
 
 3. Resume la respuesta recibida:
 
-Respuesta:
+Respuesta:el loguin se usa para entrar en cualquier palataforma donde hay tipos de usuarios.
 
 4. ¿Qué parte de la respuesta aplicaste?
 
@@ -38,12 +38,16 @@ Respuesta:
 
 6. ¿Cómo verificaste en el proyecto que la sugerencia era correcta?
 
-Respuesta:
+Respuesta:concordaba ambas cosas, y el conocimiento que hemos ido adquiriendo
 
 7. ¿Incluiste datos sensibles o credenciales reales en la consulta?
 
-Respuesta:
+Respuesta: coloque datos que estaban en el backend de la api
 
 8. ¿Qué aprendiste sobre uso responsable de IA?
 
-Respuesta:
+Respuesta:Las IA generativas son excelentes para estructurar ideas, programar lógica o sugerir conceptos creativos, 
+pero no son buscadores de verdad absolutos. A veces pueden generar datos incorrectos con total seguridad 
+(fenómeno conocido como alucinación). El uso responsable implica asumir un rol de editor: usar la IA como un 
+colaborador inicial, pero verificar siempre las fuentes, las cifras y los datos clave antes de tomar decisiones
+ importantes.
