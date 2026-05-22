@@ -1,8 +1,8 @@
 Reflexión de cierre de Semana 5 – Clase 25
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:leider david ramos caro
+Fecha:20/5/2026
+Nombre de la rama:leider_ramos
 
 Escribe una reflexión de 10 a 12 líneas respondiendo:
 
@@ -43,3 +43,16 @@ En tu respuesta menciona al menos ocho de estas ideas:
 - cultura de paz
 
 Respuesta:
+El camino desde las primeras clases hasta la consolidación de este proyecto único en GitHub transformó por completo 
+mi flujo de trabajo, pasando de la experimentación local a un entorno profesional y estructurado. Al principio, el 
+código vivía de forma estática en mi computadora; hoy, cada avance se gestiona estratégicamente dentro de un 
+repositorio remoto que sirve como el corazón del proyecto. Aprendí que la rama main es un templo sagrado que solo 
+debe contener código estable y producción, por lo que la creación de una rama personal se volvió indispensable para 
+experimentar y resolver problemas sin alterar el flujo principal. Esta evolución técnica cobró vida al dominar 
+JavaScript no solo como un lenguaje del navegador, sino en el entorno del servidor gracias a Node.js. Con la 
+integración de Express, el desarrollo dejó de ser teórico y se convirtió en la construcción real de una API 
+funcional y escalable. Pero el verdadero cambio de mentalidad ocurrió al conectar el código con el impacto social: 
+diseñar un sistema con moderación editorial básica me enseñó que la programación tiene una responsabilidad ética 
+profunda. Implementar filtros que promuevan un lenguaje responsable y no estigmatizante demostró que las herramientas
+ tecnológicas no solo deben ser eficientes, sino también constructivas, seguras y empáticas con la comunidad a la que 
+ sirven.

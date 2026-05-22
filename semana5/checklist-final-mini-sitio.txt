@@ -1,8 +1,8 @@
 Checklist final del mini-sitio – Clase 25
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:leider david ramos caro
+Fecha:20/5/2026
+Nombre de la rama:leider_ramos
 
 Marca SÍ o NO y explica brevemente.
 
@@ -10,58 +10,58 @@ Marca SÍ o NO y explica brevemente.
 
 ¿El mini-sitio abre correctamente en http://localhost:3000?
 
-Respuesta:
+Respuesta: si y carga el formulario o index
 
 2. API propia
 
 ¿El mini-sitio consume datos desde la API propia?
 
-Respuesta:
+Respuesta:si, carga las rutas especificas
 
 3. Tablero de mensajes
 
 ¿Los mensajes se cargan dinámicamente?
 
-Respuesta:
+Respuesta:si, de manera ordenada
 
 4. Calendario editorial
 
 ¿El calendario editorial se muestra correctamente?
 
-Respuesta:
+Respuesta:si, toda la informacion sugerida.
 
 5. Resumen
 
 ¿La sección de resumen carga información desde el backend?
 
-Respuesta:
+Respuesta: si, carga el total.
 
 6. Login pedagógico
 
 ¿El login pedagógico responde correctamente?
 
-Respuesta:
+Respuesta:si, con credenciales correcta e incorrecta
 
 7. Middleware simple
 
 ¿La ruta protegida responde solo después de usar el token de demostración?
 
-Respuesta:
+Respuesta: si, antes no permite por el Middleware
 
 8. Accesibilidad mínima
 
 ¿La interfaz tiene títulos, secciones y textos legibles?
 
-Respuesta:
+Respuesta:si toda la informacion es correcta.
 
 9. Minimización de datos visibles
 
 ¿La vista pública evita mostrar datos innecesarios?
 
-Respuesta:
+Respuesta:si todo el frontend esta organizado
 
 10. Funcionamiento general
 
 ¿El proyecto funciona como una herramienta comunitaria básica?
 
-Respuesta:
+Respuesta:si, aplicable y explicado en el readme.

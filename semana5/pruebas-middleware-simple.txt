@@ -1,8 +1,8 @@
 Pruebas de middleware simple – Clase 25
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:leider david ramos caro
+Fecha:20/5/2026
+Nombre de la rama:leider_ramos
 
 Importante:
 Este middleware es pedagógico. No representa seguridad real de producción.
@@ -18,7 +18,7 @@ El sistema debe negar el acceso o indicar que falta token.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si lo hace
 
 Prueba 2: Login pedagógico
 
@@ -34,7 +34,7 @@ El sistema responde login pedagógico correcto y guarda token de demostración.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta:lo guarda en almacenamiento.
 
 Prueba 3: Ruta protegida después del login
 
@@ -47,22 +47,23 @@ El sistema permite ver la respuesta de revisión editorial pedagógica.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si funciono, si entramos de manera errone no nos muestra la revision editorial.
 
 Prueba 4: Token incorrecto
 
 Explica qué debería pasar si el token no coincide con el esperado.
 
-Respuesta:
+Respuesta:mensaje de error, usuario incorrecto
 
 5. ¿Qué hace el middleware simple?
 
-Respuesta:
+Respuesta:VALIDADOR PARA ENTRAR EN UNA RUTA
 
 6. ¿Por qué este middleware no debe confundirse con seguridad real?
 
-Respuesta:
+Respuesta:por que se usa maner SIMPLE.
 
 7. ¿Qué aprendiste sobre rutas públicas y rutas protegidas?
 
-Respuesta:
+Respuesta:Las rutas públicas dejan la puerta abierta; las protegidas cierran la puerta con llave;
+y el middleware es quien verifica si tienes la llave correcta antes de dejarte girar el picaporte.
